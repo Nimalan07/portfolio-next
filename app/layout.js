@@ -1,10 +1,6 @@
 import "../styles/globals.css";
 import Navbar from "@/components/Navbar";
-
-export const metadata = {
-  title: "Nimalan Mani M | Portfolio",
-  description: "CSE AI-ML Student Portfolio",
-};
+import CursorGlow from "@/components/CursorGlow";
 
 export default function RootLayout({ children }) {
   return (
@@ -12,6 +8,7 @@ export default function RootLayout({ children }) {
       <body>
         <Navbar />
         {children}
+        <CursorGlow />
       </body>
     </html>
   );
