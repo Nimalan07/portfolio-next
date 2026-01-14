@@ -24,28 +24,49 @@ export default function Skills() {
   const scrollRef = useRef(null);
   const [activeDot, setActiveDot] = useState(0);
 
-  const scrollToIndex = (index) => {
-    const el = scrollRef.current;
-    const cardWidth = el.firstChild.offsetWidth + 24;
-    el.scrollTo({
-      left: index * cardWidth,
-      behavior: "smooth"
+const scrollToIndex = (index) => {
+  const el = scrollRef.current;
+  const card = el.children[index];
+
+  if (card) {
+    card.scrollIntoView({
+      behavior: "smooth",
+      inline: "start"
     });
-    setActiveDot(index);
+  }
+
+  setActiveDot(index);
+};
+
+useEffect(() => {
+  const el = scrollRef.current;
+
+  const handleScroll = () => {
+    const cards = Array.from(el.children);
+    const containerCenter = el.scrollLeft + el.clientWidth / 2;
+
+    let closestIndex = 0;
+    let closestDistance = Infinity;
+
+    cards.forEach((card, i) => {
+      const cardCenter =
+        card.offsetLeft + card.offsetWidth / 2;
+
+      const distance = Math.abs(containerCenter - cardCenter);
+
+      if (distance < closestDistance) {
+        closestDistance = distance;
+        closestIndex = i;
+      }
+    });
+
+    setActiveDot(closestIndex);
   };
 
-  useEffect(() => {
-    const el = scrollRef.current;
+  el.addEventListener("scroll", handleScroll);
+  return () => el.removeEventListener("scroll", handleScroll);
+}, []);
 
-    const handleScroll = () => {
-      const cardWidth = el.firstChild.offsetWidth + 24;
-      const index = Math.round(el.scrollLeft / cardWidth);
-      setActiveDot(index);
-    };
-
-    el.addEventListener("scroll", handleScroll);
-    return () => el.removeEventListener("scroll", handleScroll);
-  }, []);
 
   return (
     <section id="skills" className="section">

@@ -50,28 +50,69 @@ button:hover {
   z-index: 500;
 }
 
-
 /* =========================
-   NAVBAR (PREMIUM)
+   IMMERSIVE NAVBAR
 ========================= */
-.navbar {
-  position: sticky;
+.navbar.immersive {
+  position: fixed;
   top: 0;
+  width: 100%;
   z-index: 1000;
-  backdrop-filter: blur(12px);
+  transition: all 0.4s ease;
+  background: transparent;
+}
+
+.navbar.immersive.scrolled {
   background: rgba(255, 255, 255, 0.75);
-  border-bottom: 1px solid rgba(15, 118, 110, 0.08);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
 }
 
 .nav-inner {
   max-width: 1200px;
   margin: auto;
   height: 70px;
-  padding: 0 2rem;
+  padding: 0 2.5rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
 }
+
+/* LOGO */
+.logo {
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #0f766e;
+}
+
+/* LINKS */
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 2.4rem;
+}
+
+/* Accurate navbar highlight */
+.navbar a {
+  background-image: linear-gradient(#22c1c3, #22c1c3);
+  background-size: 0% 2px;
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  transition: background-size 0.3s ease, color 0.3s ease;
+}
+
+.navbar a:hover {
+  background-size: 100% 2px;
+  color: #0f766e;
+}
+
+
+/* HERO OFFSET FIX */
+#hero {
+  padding-top: 100px;
+}
+
 
 
 .logo {
@@ -85,39 +126,34 @@ button:hover {
   display: flex;
   gap: 2.2rem;
 }
+
 .logo {
   margin-right: 3rem;
 }
 
 
+/* =========================
+   ACCURATE TEXT HIGHLIGHT
+========================= */
 .navbar a {
   position: relative;
   text-decoration: none;
   color: #0f172a;
   font-weight: 500;
-  font-size: 0.95rem;
-  padding: 0.2rem 0;
-  transition: color 0.25s ease;
-}
-
-.navbar a::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  bottom: -4px;
-  width: 0%;
-  height: 2px;
-  background: linear-gradient(90deg, #0f766e, #22c1c3);
-  transition: width 0.3s ease;
+  background-image: linear-gradient(#22c1c3, #22c1c3);
+  background-size: 0% 2px;
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  transition: background-size 0.3s ease, color 0.3s ease;
 }
 
 .navbar a:hover {
   color: #0f766e;
+  background-size: 100% 2px;
 }
 
-.navbar a:hover::after {
-  width: 100%;
-}
+
+
 
 /* =========================
    MOBILE NAVBAR
