@@ -7,9 +7,9 @@ export default function Experience() {
       desc: "Worked on machine learning fundamentals and computer vision projects with hands-on exposure to industry tools."
     },
     {
-      role: "Data Science Master Virtual Internship",
-      org: "Eduskills (Altair)",
-      time: "Jul 2025 – Sep 2025",
+      role: "Data Analytics Internship",
+      org: "Kaashiv Infotech",
+      time: "Nov 2025 – Dec 2025",
       desc: "Applied end-to-end data science workflows including data analysis, model building, and visualization."
     }
   ];
