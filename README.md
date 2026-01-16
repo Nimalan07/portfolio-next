@@ -1,36 +1,60 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌐 Nimalan Mani M – Portfolio
 
-## Getting Started
+A modern, responsive personal portfolio built with **Next.js** and deployed on **Vercel**.  
+It showcases my skills, projects, experience, and achievements in a clean, interactive way.
 
-First, run the development server:
+🔗 **Live Site:** https://nimalan-portfolio.vercel.app/
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+---
+
+## ✨ Features
+
+- ⚡ Built with **Next.js (App Router)**
+- 🎨 Clean & modern UI with smooth hover effects
+- 🖱️ Interactive cursor glow
+- 📱 Fully responsive (mobile & desktop)
+- 🧩 Modular component-based structure
+- 🎯 Skills carousel with dot navigation
+- 🧑‍💼 Experience timeline
+- 🏆 Achievements section
+- 📬 Contact form for easy communication
+- 🚀 Deployed on **Vercel** with auto-deploy from GitHub
+
+---
+
+## 🛠️ Tech Stack
+
+- **Frontend:** Next.js, React
+- **Styling:** CSS (custom, no UI library)
+- **Deployment:** Vercel
+- **Version Control:** Git & GitHub
+
+---
+
+## 📂 Project Structure
 ```
+portfolio-next/
+├── app/ # App Router pages
+├── components/ # Reusable UI components
+├── public/ # Static assets (images, resume)
+├── styles/ # Global styles
+├── package.json
+└── README.md
+```
+---
+## 📦 Deployment
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+This project is deployed using Vercel.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+Every push to the main branch triggers an automatic redeploy.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
+## 📫 Contact
 
-## Learn More
+If you’d like to connect, collaborate, or have an opportunity to discuss:
 
-To learn more about Next.js, take a look at the following resources:
+📧 Email: mnimalanmani@gmail.com
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+💼 LinkedIn: https://linkedin.com/in/nimalan-mani-m
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+🐙 GitHub: https://github.com/Nimalan07
