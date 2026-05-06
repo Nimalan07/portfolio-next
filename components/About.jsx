@@ -7,11 +7,21 @@ export default function About() {
         <div className="fancy-card no-icon">
           <h3>Who I Am</h3>
           <p>
-            BE CSE (AI-ML) student at Chennai Institute of Technology with a strong
-            interest in software engineering, artificial intelligence, and
-            data-driven problem solving. I enjoy building scalable solutions and
-            continuously improving my technical skills.
-          </p>
+  I am an AI/ML undergraduate at Chennai Institute of Technology
+  passionate about developing intelligent systems using machine learning,
+  data analytics, and predictive modeling.
+</p>
+
+<p>
+  I have experience building end-to-end ML projects involving
+  XGBoost, Logistic Regression, Power BI, Streamlit, and real-world datasets,
+  with a strong focus on problem solving and scalable solutions.
+</p>
+
+<p>
+  I've also solved 600+ LeetCode problems, strengthening my
+  understanding of algorithms and software engineering fundamentals.
+</p>
         </div>
 
         <div className="fancy-card no-icon">

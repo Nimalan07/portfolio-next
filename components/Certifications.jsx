@@ -2,8 +2,6 @@ export default function Certifications() {
   const certs = [
     "Programming Essentials using Python – Cisco",
     "Introduction to Data Science – Cisco",
-    "Introduction to Cybersecurity – Cisco",
-    "CCNA: Introduction to Networks – Cisco",
     "AWS Cloud Practitioner Essentials – AWS"
   ];
 

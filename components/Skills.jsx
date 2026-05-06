@@ -8,17 +8,22 @@ export default function Skills() {
       skills: ["Python", "C++", "SQL", "JavaScript"]
     },
     {
-      title: "Web Technologies",
-      skills: ["HTML", "CSS", "JavaScript"]
+      title: "Machine Learning",
+      skills: ["Supervised Learning",  "Classification",  "Regression",  "Feature Engineering",  "Model Evaluation"]
     },
     {
-      title: "AI / ML",
-      skills: ["Machine Learning", "OpenCV", "Data Analysis"]
+      title: "Data Science",
+      skills:["EDA",  "Data Cleaning",  "Statistical Analysis",  "Predictive Analytics"]
     },
     {
-      title: "Tools",
-      skills: ["Power BI", "MySQL", "VS Code"]
+      title: "Libraries & Tools",
+      skills: ["Scikit-learn",  "Pandas",  "NumPy",  "Matplotlib",  "Power BI",  "Streamlit"]
+    },
+    {
+      title: "Platforms",
+      skills: ["Git",  "MySQL",  "Jupyter Notebook",  "VS Code",  "Docker"]
     }
+
   ];
 
   const scrollRef = useRef(null);

@@ -4,13 +4,13 @@ export default function Experience() {
       role: "AI-ML Virtual Internship",
       org: "Eduskills (Google for Developers)",
       time: "Apr 2025 – Jun 2025",
-      desc: "Worked on machine learning fundamentals and computer vision projects with hands-on exposure to industry tools."
+      desc: "Completed AI/ML internship under Google for Developers via Eduskills,working with machine learning concepts and real-world datasets"
     },
     {
       role: "Data Analytics Internship",
       org: "Kaashiv Infotech",
       time: "Nov 2025 – Dec 2025",
-      desc: "Applied end-to-end data science workflows including data analysis, model building, and visualization."
+      desc: "Performed data cleaning, visualization, and insight generation during Data Analytics internship at Kaashiv Infotech."
     }
   ];
 

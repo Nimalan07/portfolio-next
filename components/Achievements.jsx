@@ -14,7 +14,7 @@ export default function Achievements() {
     },
     {
       icon: "💻",
-      title: "Solved 500+ LeetCode Problems",
+      title: "Solved 600+ LeetCode Problems",
       subtitle: "DSA & Consistency",
       year: "Ongoing"
     }
