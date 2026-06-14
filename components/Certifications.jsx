@@ -1,19 +1,18 @@
 export default function Certifications() {
-  const certs = [
-    "Programming Essentials using Python – Cisco",
-    "Introduction to Data Science – Cisco",
-    "AWS Cloud Practitioner Essentials – AWS"
+  const certifications = [
+    "AWS Cloud Practitioner Essentials",
+    "Programming Essentials in Python - Cisco",
+    "Introduction to Data Science - Cisco"
   ];
 
   return (
-       <section id="certifications" className="section">
-
+    <section id="certifications" className="section">
       <h2>Certifications</h2>
 
       <div className="fancy-grid">
-        {certs.map((c, i) => (
-          <div key={i} className="fancy-card no-icon">
-            <p>{c}</p>
+        {certifications.map((cert, index) => (
+          <div key={index} className="fancy-card no-icon">
+            <h3>{cert}</h3>
           </div>
         ))}
       </div>

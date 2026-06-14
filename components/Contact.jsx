@@ -43,11 +43,11 @@ export default function Contact() {
     <section id="contact" className="section contact">
       <h2>Get In Touch</h2>
 
-      <p className="contact-intro">
-        Have a question or an opportunity in mind?
-Fill out the form below, and I'll respond as soon as possible.
-      </p>
-
+    <p className="contact-intro">
+  Interested in AI/ML, software development, data analytics,
+  internships, or collaboration opportunities?
+  Feel free to reach out and I'll get back to you as soon as possible.
+</p>
       <form className="contact-form" onSubmit={handleSubmit}>
         <input
           type="text"

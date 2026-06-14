@@ -3,34 +3,33 @@ export default function About() {
     <section id="about" className="section">
       <h2>About Me</h2>
 
-      <div className="fancy-grid">
-        <div className="fancy-card no-icon">
-          <h3>Who I Am</h3>
-          <p>
-  I am an AI/ML undergraduate at Chennai Institute of Technology
-  passionate about developing intelligent systems using machine learning,
-  data analytics, and predictive modeling.
-</p>
+      <div className="fancy-card no-icon">
+        <p>
+          I am a BE CSE (Artificial Intelligence & Machine Learning) student at
+          Chennai Institute of Technology with a strong interest in Machine
+          Learning, NLP, and Software Development.
+        </p>
 
-<p>
-  I have experience building end-to-end ML projects involving
-  XGBoost, Logistic Regression, Power BI, Streamlit, and real-world datasets,
-  with a strong focus on problem solving and scalable solutions.
-</p>
+        <br />
 
-<p>
-  I've also solved 600+ LeetCode problems, strengthening my
-  understanding of algorithms and software engineering fundamentals.
-</p>
-        </div>
+        <p>
+          I enjoy building intelligent applications ranging from RAG-powered
+          customer support systems and document intelligence platforms to
+          predictive analytics solutions.
+        </p>
 
-        <div className="fancy-card no-icon">
-          <h3>Education</h3>
-          <p>Chennai Institute of Technology</p>
-          <p>BE – Computer Science & Engineering (AI-ML)</p>
-          <p>2024 – 2028</p>
-          <span className="badge">CGPA: 7.98</span>
-        </div>
+        <br />
+
+        <p>
+          Alongside AI/ML, I actively practice Data Structures and Algorithms
+          and have solved over 700+ LeetCode problems.
+        </p>
+
+        <br />
+
+        <p>
+          <strong>CGPA:</strong> 7.97
+        </p>
       </div>
     </section>
   );

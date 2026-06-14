@@ -1,19 +1,25 @@
 export default function Projects() {
   const projects = [
     {
+      title: "AI Receptionist & Customer Interaction SaaS",
+      description:
+        "Developed a RAG-powered customer support platform using FastAPI, Next.js, ChromaDB, and Ollama with website and PDF knowledge ingestion.",
+      tech:
+        "FastAPI • Next.js • ChromaDB • Ollama • RAG"
+    },
+    {
+      title: "NLP-Based Document Intelligence System",
+      description:
+        "Built an AI-powered document intelligence platform using FastAPI, spaCy, and Tesseract OCR to extract structured information from scanned documents using Named Entity Recognition.",
+      tech:
+        "FastAPI • NLP • spaCy • OCR • Docker"
+    },
+    {
       title: "NASA Predictive Maintenance System",
-      desc: "Built an end-to-end predictive maintenance system using XGBoost on NASA CMAPSS dataset to estimate aircraft engine Remaining Useful Life (RUL) with probabilistic risk scoring.",
-      tech: "Python • XGBoost • Streamlit • Docker"
-    },
-    {
-      title: "AI Powered Student Performance Prediction",
-      desc: "Developed a Logistic Regression model achieving 91.67% accuracy with real-time prediction and interactive Streamlit deployment.",
-      tech: "Python • Scikit-learn • Streamlit"
-    },
-    {
-      title: "Customer Churn Prediction",
-      desc: "Built an end-to-end churn prediction pipeline achieving 85.37% accuracy and ROC-AUC of 0.93 with business analytics dashboards.",
-      tech: "Python • Machine Learning • Power BI"
+      description:
+        "Developed an end-to-end predictive maintenance system using XGBoost on NASA CMAPSS dataset to estimate aircraft engine Remaining Useful Life (RUL) with probabilistic risk scoring.",
+      tech:
+        "Python • XGBoost • Streamlit • Docker"
     }
   ];
 
@@ -22,13 +28,15 @@ export default function Projects() {
       <h2>Projects</h2>
 
       <div className="fancy-grid">
-        {projects.map((p, i) => (
-          <div key={i} className="fancy-card no-icon">
-            <h3>{p.title}</h3>
+        {projects.map((project, index) => (
+          <div key={index} className="fancy-card no-icon">
+            <h3>{project.title}</h3>
 
-            <p>{p.desc}</p>
+            <p>{project.description}</p>
 
-            <span className="badge">{p.tech}</span>
+            <span className="badge">
+              {project.tech}
+            </span>
           </div>
         ))}
       </div>

@@ -3,29 +3,60 @@ import { useRef, useState, useEffect } from "react";
 
 export default function Skills() {
   const groups = [
-    {
-      title: "Languages",
-      skills: ["Python", "C++", "SQL", "JavaScript"]
-    },
-    {
-      title: "Machine Learning",
-      skills: ["Supervised Learning",  "Classification",  "Regression",  "Feature Engineering",  "Model Evaluation"]
-    },
-    {
-      title: "Data Science",
-      skills:["EDA",  "Data Cleaning",  "Statistical Analysis",  "Predictive Analytics"]
-    },
-    {
-      title: "Libraries & Tools",
-      skills: ["Scikit-learn",  "Pandas",  "NumPy",  "Matplotlib",  "Power BI",  "Streamlit"]
-    },
-    {
-      title: "Platforms",
-      skills: ["Git",  "MySQL",  "Jupyter Notebook",  "VS Code",  "Docker"]
-    }
-
-  ];
-
+  {
+    title: "Programming",
+    skills: ["Python", "C++", "SQL", "JavaScript"]
+  },
+  {
+    title: "AI / ML",
+    skills: [
+      "Machine Learning",
+      "NLP",
+      "RAG",
+      "Vector Embeddings",
+      "OCR"
+    ]
+  },
+  {
+    title: "Frameworks",
+    skills: [
+      "FastAPI",
+      "Next.js",
+      "React"
+    ]
+  },
+  {
+    title: "Libraries",
+    skills: [
+      "Scikit-learn",
+      "Pandas",
+      "NumPy",
+      "Matplotlib",
+      "ChromaDB",
+      "Ollama",
+      "Tesseract OCR"
+    ]
+  },
+  {
+    title: "Databases",
+    skills: [
+      "SQLite",
+      "MySQL"
+    ]
+  },
+  {
+    title: "Tools",
+    skills: [
+      "Git",
+      "GitHub",
+      "Docker",
+      "Power BI",
+      "Streamlit",
+      "VS Code",
+      "Jupyter Notebook"
+    ]
+  }
+];
   const scrollRef = useRef(null);
   const [activeDot, setActiveDot] = useState(0);
 

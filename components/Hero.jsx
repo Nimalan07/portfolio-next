@@ -3,20 +3,25 @@ export default function Hero() {
     <section id="hero" className="section hero">
       <div className="hero-content">
         <h1>
-  Hi, I'm <span>Nimalan Mani M</span>
-</h1>
+          Hi, I'm <span>Nimalan Mani</span>
+        </h1>
 
-<h2>
-  AI/ML Engineer • Machine Learning Developer
-</h2>
+        <h2>
+          AI/ML Engineer • Full Stack Developer • Problem Solver
+        </h2>
 
-<p>
-  Building intelligent, data-driven systems using machine learning,
-  predictive analytics, and interactive dashboards with real-world datasets.
-</p>
+        <p>
+          AI/ML undergraduate focused on building end-to-end data-driven
+          solutions using Machine Learning, NLP, RAG systems, and modern web
+          technologies. Passionate about developing intelligent applications
+          that solve real-world problems.
+        </p>
 
         <div className="buttons">
-          <a href="#projects" className="btn">View Projects</a>
+          <a href="#projects" className="btn">
+            View Projects
+          </a>
+
           <a href="/resume.pdf" download className="btn outline">
             Download Resume
           </a>
@@ -24,4 +29,5 @@ export default function Hero() {
       </div>
     </section>
   );
+  
 }
